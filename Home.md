@@ -1,0 +1,1 @@
+Welcome to the simple-dark-redux wiki! This wiki will explain each of the user variables that you can use for customization.
