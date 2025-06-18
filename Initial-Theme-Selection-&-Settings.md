@@ -1,9 +1,19 @@
-# Table of Contents
+<table>
+<td valign="top" width="65%">
+<h1>Overview</h1>
+
+The basic customization settings of the userstyle.
+</td>
+<td valign="top" width="35%">
+<h1>Table of Contents</h1>
+
 1. Theme
-2. Usertab BG
-3. Navigation Position
-4. Sticky Navigation
-5. Hide Ad Containers
+1. Usertab BG
+1. Navigation Position
+1. Sticky Navigation
+1. Hide Ad Containers
+</td>
+</table>
 
 ---
 
