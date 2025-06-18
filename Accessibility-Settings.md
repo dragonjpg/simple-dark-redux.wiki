@@ -1,11 +1,13 @@
 <table>
+<tr valign="top">
+<th><h1>Overview</h1></th>
+<th><h1>Table of Contents</h1></th></tr>
+<tr valign="top">
 <td valign="top">
-<h1>Overview</h1>
 
 These settings aim to allow users some control over inaccessible parts of the website, such as small font sizes in the forums and DMs, or unreadable user text styling.
 </td>
 <td valign="top" width="35%">
-<h1>Table of Contents</h1>
 
 1. Larger Modal Buttons
 1. BBCode Link Styling
@@ -21,6 +23,7 @@ These settings aim to allow users some control over inaccessible parts of the we
 1. User-set Fonts in Dragon Bios
 1. User-set Fonts in Forum
 </td>
+</tr>
 </table>
 
 
