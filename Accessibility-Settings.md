@@ -1,4 +1,13 @@
-# Table of Contents
+<table>
+<td valign="top">
+<h1>Overview</h1>
+
+These settings aim to allow users some control over inaccessible parts of the website, such as small\
+font sizes in the forums and DMs, or unreadable user text styling.
+</td>
+<td valign="top">
+<h2>Table of Contents</h2>
+
 1. Larger Modal Buttons
 1. BBCode Link Styling
 1. Emphasize Nested Quotes & Hiddens
@@ -12,7 +21,8 @@
 1. User-set Fonts in Clan Bios
 1. User-set Fonts in Dragon Bios
 1. User-set Fonts in Forum
-
+</td>
+</table>
 
 
 ---
