@@ -1,0 +1,3 @@
+---
+
+[Home](https://github.com/dragonjpg/simple-dark-redux/wiki/) &bull; [Initial Theme Selection & Settings](https://github.com/dragonjpg/simple-dark-redux/wiki/Theme-Selection-&-Customization-Options) &bull; [Accessibility Settings](https://github.com/dragonjpg/simple-dark-redux/wiki/Accesibility-Settings) &bull; [Custom Theme Settings](https://github.com/dragonjpg/simple-dark-redux/wiki/Custom-Theme-Settings-&-Colors)
