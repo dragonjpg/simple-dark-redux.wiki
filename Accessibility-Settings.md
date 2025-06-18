@@ -4,7 +4,7 @@
 
 These settings aim to allow users some control over inaccessible parts of the website, such as small font sizes in the forums and DMs, or unreadable user text styling.
 </td>
-<td valign="top">
+<td valign="top" width="35%">
 <h2>Table of Contents</h2>
 
 1. Larger Modal Buttons
