@@ -1,11 +1,13 @@
-<table width="100%">
-<td valign="top" width="65%">
-<h1>Overview</h1>
+<table>
+<tr valign="top">
+<th><h1>Overview</h1></th>
+<th><h1>Table of Contents</h1></th></tr>
+<tr valign="top">
+<td valign="top">
 
-The basic customization settings of the userstyle.
+The most basic customization settings of the userstyle.
 </td>
-<td valign="top" width="35%">
-<h1>Table of Contents</h1>
+<td valign="top">
 
 1. Theme
 1. Usertab BG
@@ -13,6 +15,7 @@ The basic customization settings of the userstyle.
 1. Sticky Navigation
 1. Hide Ad Containers
 </td>
+</tr>
 </table>
 
 ---
