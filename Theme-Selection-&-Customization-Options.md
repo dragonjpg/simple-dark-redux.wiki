@@ -8,7 +8,8 @@
 ---
 
 ## 1. Theme
-Select From the Following Themes:
+
+**Select From the Following Themes:**
 - 
 
 ---
