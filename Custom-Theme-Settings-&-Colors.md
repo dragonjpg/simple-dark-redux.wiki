@@ -1,7 +1,12 @@
-# Table of Contents
+<table>
+<td>
+<h1>Table of Contents</h1>
+
 1. Buttons & Default Site BG
-2. Buttons & Default Site BG Hue
-3. Color Variables
+1. Buttons & Default Site BG Hue
+1. Color Variables
+</td>
+</table>
 
 ---
 
