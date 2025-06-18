@@ -8,9 +8,12 @@
 ---
 
 ## 1. Theme
-
-**Select From the Following Themes:**
-- 
+Select From the following themes:
+- Blue
+- Gray
+- Copper
+- Dracula
+- Custom
 
 ---
 
